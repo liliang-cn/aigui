@@ -1,5 +1,7 @@
 # @ai-gui/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liliang-cn-aigui-0e2fc770/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liliang-cn-aigui-0e2fc770)
+
 [![npm](https://img.shields.io/npm/v/@ai-gui/mcp)](https://www.npmjs.com/package/@ai-gui/mcp)
 [![license](https://img.shields.io/npm/l/@ai-gui/mcp)](https://github.com/liliang-cn/aigui/blob/main/LICENSE)
 [![CI](https://github.com/liliang-cn/aigui/actions/workflows/ci.yml/badge.svg)](https://github.com/liliang-cn/aigui/actions/workflows/ci.yml)
